@@ -5,7 +5,7 @@
 * [Logging in as an admin user](#logging-in-as-an-admin-user)
 * [Seeding the database](#seeding-the-database)
 * [Installing packages](#installing-packages)
-* [Creating & running database migrations](#creating-&-running-database-migrations)
+* [Creating & running database migrations](#creating--running-database-migrations)
 
 ## [FAQ](#frequently-asked-questions)
 * [What does this do and how do I get started?](#what-does-this-do-and-how-do-i-get-started)
