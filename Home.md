@@ -1,9 +1,9 @@
 # Table of Contents
 ## FAQ
-* [What does this do and how do I get started?](https://github.com/Bernie-2016/ground-control/wiki/_new#what-does-this-do-and-how-do-i-get-started)
-* [What stack is this project using?](https://github.com/Bernie-2016/ground-control/wiki/_new#what-stack-is-this-project-using)
-* [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki/_new#whats-the-end-game)
-* [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki/_new#what-are-these-crms-the-campaign-uses)
+* [What does this do and how do I get started?](https://github.com/Bernie-2016/ground-control/wiki/#what-does-this-do-and-how-do-i-get-started)
+* [What stack is this project using?](https://github.com/Bernie-2016/ground-control/wiki/#what-stack-is-this-project-using)
+* [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki/#whats-the-end-game)
+* [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki/#what-are-these-crms-the-campaign-uses)
 
 
 
