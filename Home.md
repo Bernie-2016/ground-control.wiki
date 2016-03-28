@@ -6,6 +6,7 @@
 * [Seeding the database](#seeding-the-database)
 * [Installing packages](#installing-packages)
 * [Creating & running database migrations](#creating--running-database-migrations)
+* [Communicating & requesting help](#communicating--requesting-help)
 
 ## [FAQ](#frequently-asked-questions)
 * [What does this do and how do I get started?](#what-does-this-do-and-how-do-i-get-started)
@@ -59,6 +60,11 @@ When you're done writing your migration, run it with
 
 For more information, see the knex.js migrations docs: http://knexjs.org/#Migrations
 
+***
+
+### Communicating & requesting help
+If you are feeling stuck/aren't familiar with any of this and want some help, please don't bang your head against a wall!  Talk to me (jacoblegrone@berniesanders.com, @jlegrone in the [BernieBuilders Slack](https://organize.berniesanders.com/slack/berniebuilders)).
+
 # Frequently Asked Questions
 ### What does this do and how do I get started?
 
@@ -77,8 +83,6 @@ Now, if you go to `http://localhost:3000` and signup/login, you shoul see your a
 ### What stack is this project using?
 
 We are using PostgreSQL for our database. On top of that, we are creating a [GraphQL](http://graphql.org/) API.  GraphQL is designed to make it easy to build APIs for objects that have many relationships.  On the frontend, we are using [React](https://facebook.github.io/react/) for the view layer, and React talks to GraphQL via [Relay](https://facebook.github.io/relay/).
-
-If you are feeling stuck/aren't familiar with any of this and want some help, please don't bang your head against a wall!  Talk to me (jacoblegrone@berniesanders.com, @jlegrone in the [BernieBuilders Slack](https://organize.berniesanders.com/slack/berniebuilders)).
 
 ***
 
