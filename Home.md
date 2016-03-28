@@ -5,7 +5,7 @@
 * [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki#whats-the-end-game)
 * [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki#what-are-these-crms-the-campaign-uses)
 
-## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing)
+## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
 * [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
 * [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
 
