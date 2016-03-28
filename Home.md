@@ -2,7 +2,7 @@
 
 ## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
 * [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
-* [Logging in as admin user](logging-in-as-admin-user)
+* [Logging in as admin user](#logging-in-as-admin-user)
 * [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
 * [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
 
