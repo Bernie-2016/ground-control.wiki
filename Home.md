@@ -2,6 +2,7 @@
 
 ## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
 * [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
+* [Log in as admin user](https://github.com/Bernie-2016/ground-control/wiki#log-in-as-admin-user)
 * [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
 * [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
 
@@ -17,6 +18,14 @@
 You can jump right in to see issues that are ready to be tackled by looking at the [status-ready](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Astatus-ready) issue label. If you are just getting started with the project, also check out the [newbie-friendly](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie-friendly) label.
 
 You can also see an overview of where all of our issues stand at https://waffle.io/Bernie-2016/ground-control
+
+### Logging in as an admin user
+
+By default, two admin level accounts are created by the seed script:
+* username: `admin@localhost.com`, password: `admin` (a normal admin user)
+* username: `superuser@localhost.com`, password: `admin` (an admin user with elevated privileges)
+
+Log in with either of those credentials when you first go to `localhost:3000` and then check out `localhost:3000/admin`.
 
 ### Seeding the database
 If you ever want to re-seed the database, run `npm run seed` while the server is running.
