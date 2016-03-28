@@ -1,5 +1,5 @@
 # Table of Contents
-## Frequently Asked Questions
+## [FAQ](https://github.com/Bernie-2016/ground-control/wiki#frequently-asked-questions)
 * [What does this do and how do I get started?](https://github.com/Bernie-2016/ground-control/wiki#what-does-this-do-and-how-do-i-get-started)
 * [What stack is this project using?](https://github.com/Bernie-2016/ground-control/wiki#what-stack-is-this-project-using)
 * [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki#whats-the-end-game)
