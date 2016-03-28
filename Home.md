@@ -5,6 +5,9 @@
 * [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki#whats-the-end-game)
 * [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki#what-are-these-crms-the-campaign-uses)
 
+## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing)
+* [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
+* [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
 
 # Frequently Asked Questions
 ### What does this do and how do I get started?
@@ -45,3 +48,15 @@ VAN and BSD have their own APIs, and currently Ground Control makes use of the B
 
 * [Blue State Digital (BSD) API Reference](https://www.bluestatedigital.com/page/api/doc)
 * [Voter Activation Network (VAN) API Reference](http://developers.ngpvan.com/van-api)
+
+
+## Developing
+
+### Seeding the database
+If you ever want to re-seed the database, run
+`npm run seed` while the server is running, or `/.setup-osx`/`./setup-linux` while server is not running.
+
+### Installing packages
+If you need to add a new package, run `npm install package-name --save`.
+
+Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
