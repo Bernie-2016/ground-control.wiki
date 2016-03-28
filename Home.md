@@ -8,6 +8,7 @@
 ## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
 * [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
 * [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
+* [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
 
 # Frequently Asked Questions
 ### What does this do and how do I get started?
@@ -51,6 +52,11 @@ VAN and BSD have their own APIs, and currently Ground Control makes use of the B
 
 
 ## Developing
+
+### Finding issues to work on
+You can jump right in to see issues that are ready to be tackled by looking at the [status-ready](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Astatus-ready) issue label. If you are just getting started with the project, also check out the [newbie-friendly](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie-friendly) label.
+
+You can also see an overview of where all of our issues stand at https://waffle.io/Bernie-2016/ground-control
 
 ### Seeding the database
 If you ever want to re-seed the database, run `npm run seed` while the server is running.
