@@ -28,6 +28,8 @@ By default, two admin level accounts are created by the seed script:
 
 Log in with either of those credentials when you first go to `localhost:3000` and then check out `localhost:3000/admin`.
 
+***
+
 ### Seeding the database
 If you ever want to re-seed the database, run `npm run seed` while the server is running.
 
