@@ -6,9 +6,9 @@
 * [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki#what-are-these-crms-the-campaign-uses)
 
 ## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
+* [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
 * [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
 * [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
-* [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
 
 # Frequently Asked Questions
 ### What does this do and how do I get started?
