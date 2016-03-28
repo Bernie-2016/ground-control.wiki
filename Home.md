@@ -1,12 +1,12 @@
 # Table of Contents
-## FAQ
+## Frequently Asked Questions
 * [What does this do and how do I get started?](https://github.com/Bernie-2016/ground-control/wiki#what-does-this-do-and-how-do-i-get-started)
 * [What stack is this project using?](https://github.com/Bernie-2016/ground-control/wiki#what-stack-is-this-project-using)
 * [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki#whats-the-end-game)
 * [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki#what-are-these-crms-the-campaign-uses)
 
 
-
+# Frequently Asked Questions
 ### What does this do and how do I get started?
 
 To get started with Ground Control, once it's running, go to `http://localhost:3000/admin`. From there, you can see the events administration section and the call assignment creation section.  To create a call assignment, do the following:
