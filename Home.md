@@ -1,14 +1,32 @@
 # Table of Contents
+
+## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
+* [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
+* [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
+* [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
+
 ## [FAQ](https://github.com/Bernie-2016/ground-control/wiki#frequently-asked-questions)
 * [What does this do and how do I get started?](https://github.com/Bernie-2016/ground-control/wiki#what-does-this-do-and-how-do-i-get-started)
 * [What stack is this project using?](https://github.com/Bernie-2016/ground-control/wiki#what-stack-is-this-project-using)
 * [What's the end game?](https://github.com/Bernie-2016/ground-control/wiki#whats-the-end-game)
 * [What are these "CRMs" the campaign uses?](https://github.com/Bernie-2016/ground-control/wiki#what-are-these-crms-the-campaign-uses)
 
-## [Developing](https://github.com/Bernie-2016/ground-control/wiki#developing-1)
-* [Finding issues to work on](https://github.com/Bernie-2016/ground-control/wiki#finding-issues-to-work-on)
-* [Seeding the database](https://github.com/Bernie-2016/ground-control/wiki#seeding-the-database)
-* [Installing packages](https://github.com/Bernie-2016/ground-control/wiki#installing-packages)
+## Developing
+
+### Finding issues to work on
+You can jump right in to see issues that are ready to be tackled by looking at the [status-ready](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Astatus-ready) issue label. If you are just getting started with the project, also check out the [newbie-friendly](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie-friendly) label.
+
+You can also see an overview of where all of our issues stand at https://waffle.io/Bernie-2016/ground-control
+
+### Seeding the database
+If you ever want to re-seed the database, run `npm run seed` while the server is running.
+
+Alternatively run `/.setup-osx` or `./setup-linux` while server is not running.
+
+### Installing packages
+If you need to add a new package, run `npm install package-name --save`.
+
+Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
 
 # Frequently Asked Questions
 ### What does this do and how do I get started?
@@ -49,21 +67,3 @@ VAN and BSD have their own APIs, and currently Ground Control makes use of the B
 
 * [Blue State Digital (BSD) API Reference](https://www.bluestatedigital.com/page/api/doc)
 * [Voter Activation Network (VAN) API Reference](http://developers.ngpvan.com/van-api)
-
-
-## Developing
-
-### Finding issues to work on
-You can jump right in to see issues that are ready to be tackled by looking at the [status-ready](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Astatus-ready) issue label. If you are just getting started with the project, also check out the [newbie-friendly](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie-friendly) label.
-
-You can also see an overview of where all of our issues stand at https://waffle.io/Bernie-2016/ground-control
-
-### Seeding the database
-If you ever want to re-seed the database, run `npm run seed` while the server is running.
-
-Alternatively run `/.setup-osx` or `./setup-linux` while server is not running.
-
-### Installing packages
-If you need to add a new package, run `npm install package-name --save`.
-
-Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
