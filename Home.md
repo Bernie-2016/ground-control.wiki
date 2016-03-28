@@ -39,11 +39,15 @@ If you need to add a new package, run `npm install package-name --save`.
 Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
 
 ### Creating & running database migrations
-To create a new migration, run `npm run knex migrate:make your_new_migration_name`.
+To create a new migration, run
 
-A new migration will be created at `src/backend/data/migrations/timestamp_your_new_migration_name.js`.
+`npm run knex migrate:make new_migration_name`
 
-When you're done writing your migration, run it with `npm run migrate`.
+A new migration will be created at `src/backend/data/migrations/timestamp_new_migration_name.js`.
+
+When you're done writing your migration, run it with
+
+`npm run migrate`
 
 For more information, see the knex.js migrations docs: http://knexjs.org/#Migrations
 
