@@ -5,6 +5,7 @@
 * [Logging in as an admin user](#logging-in-as-an-admin-user)
 * [Seeding the database](#seeding-the-database)
 * [Installing packages](#installing-packages)
+* [Creating & running database migrations](#creating-&-running-database-migrations)
 
 ## [FAQ](#frequently-asked-questions)
 * [What does this do and how do I get started?](#what-does-this-do-and-how-do-i-get-started)
@@ -36,6 +37,15 @@ Alternatively run `/.setup-osx` or `./setup-linux` while server is not running.
 If you need to add a new package, run `npm install package-name --save`.
 
 Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
+
+### Creating & running database migrations
+To create a new migration, run `npm run knex migrate:make your_new_migration_name`.
+
+A new migration will be created at `src/backend/data/migrations/timestamp_your_new_migration_name.js`.
+
+When you're done writing your migration, run it with `npm run migrate`.
+
+For more information, see the knex.js migrations docs: http://knexjs.org/#Migrations
 
 # Frequently Asked Questions
 ### What does this do and how do I get started?
