@@ -20,6 +20,8 @@ You can jump right in to see issues that are ready to be tackled by looking at t
 
 You can also see an overview of where all of our issues stand at https://waffle.io/Bernie-2016/ground-control
 
+***
+
 ### Logging in as an admin user
 
 By default, two admin level accounts are created by the seed script:
@@ -35,10 +37,14 @@ If you ever want to re-seed the database, run `npm run seed` while the server is
 
 Alternatively run `/.setup-osx` or `./setup-linux` while server is not running.
 
+***
+
 ### Installing packages
 If you need to add a new package, run `npm install package-name --save`.
 
 Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
+
+***
 
 ### Creating & running database migrations
 To create a new migration, run
@@ -66,11 +72,15 @@ To get started with Ground Control, once it's running, go to `http://localhost:3
 
 Now, if you go to `http://localhost:3000` and signup/login, you shoul see your assignment on the left side.  Click it to test it out and start making calls!
 
+***
+
 ### What stack is this project using?
 
 We are using PostgreSQL for our database. On top of that, we are creating a [GraphQL](http://graphql.org/) API.  GraphQL is designed to make it easy to build APIs for objects that have many relationships.  On the frontend, we are using [React](https://facebook.github.io/react/) for the view layer, and React talks to GraphQL via [Relay](https://facebook.github.io/relay/).
 
 If you are feeling stuck/aren't familiar with any of this and want some help, please don't bang your head against a wall!  Talk to me (jacoblegrone@berniesanders.com, @jlegrone in the [BernieBuilders Slack](https://organize.berniesanders.com/slack/berniebuilders)).
+
+***
 
 ### What's the end game?
 
@@ -83,6 +93,8 @@ The grand purpose of Ground Control is to be:
 3. Be a repository for data that does not fit neatly into BSD and VAN and give people outside of our system access to this data as well
 
 4. An effort to build out more organizing tools on top of what we already have (which leads to the data in #2).
+
+***
 
 ### What are these "CRMs" the campaign uses?
 
