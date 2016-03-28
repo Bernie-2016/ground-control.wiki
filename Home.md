@@ -2,11 +2,11 @@
 
 ## [Developing](#developing-1)
 * [Finding issues to work on](#finding-issues-to-work-on)
+* [Communication & requesting help](#communication--requesting-help)
 * [Logging in as an admin user](#logging-in-as-an-admin-user)
 * [Seeding the database](#seeding-the-database)
 * [Installing packages](#installing-packages)
 * [Creating & running database migrations](#creating--running-database-migrations)
-* [Communicating & requesting help](#communicating--requesting-help)
 
 ## [FAQ](#frequently-asked-questions)
 * [What does this do and how do I get started?](#what-does-this-do-and-how-do-i-get-started)
@@ -20,6 +20,11 @@
 You can jump right in to see issues that are ready to be tackled by looking at the [status-ready](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Astatus-ready) issue label. If you are just getting started with the project, also check out the [newbie-friendly](https://github.com/Bernie-2016/ground-control/issues?q=is%3Aissue+is%3Aopen+label%3Anewbie-friendly) label.
 
 You can also see an overview of where all of our issues stand at https://waffle.io/Bernie-2016/ground-control
+
+***
+
+### Communication & requesting help
+If you are feeling stuck/aren't familiar with any of this and want some help, please don't bang your head against a wall!  Talk to me (jacoblegrone@berniesanders.com, @jlegrone in the [BernieBuilders Slack](https://organize.berniesanders.com/slack/berniebuilders)).
 
 ***
 
@@ -59,11 +64,6 @@ When you're done writing your migration, run it with
 `npm run migrate`
 
 For more information, see the knex.js migrations docs: http://knexjs.org/#Migrations
-
-***
-
-### Communicating & requesting help
-If you are feeling stuck/aren't familiar with any of this and want some help, please don't bang your head against a wall!  Talk to me (jacoblegrone@berniesanders.com, @jlegrone in the [BernieBuilders Slack](https://organize.berniesanders.com/slack/berniebuilders)).
 
 # Frequently Asked Questions
 ### What does this do and how do I get started?
