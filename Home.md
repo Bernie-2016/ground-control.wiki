@@ -53,8 +53,9 @@ VAN and BSD have their own APIs, and currently Ground Control makes use of the B
 ## Developing
 
 ### Seeding the database
-If you ever want to re-seed the database, run
-`npm run seed` while the server is running, or `/.setup-osx`/`./setup-linux` while server is not running.
+If you ever want to re-seed the database, run `npm run seed` while the server is running.
+
+Alternatively run `/.setup-osx` or `./setup-linux` while server is not running.
 
 ### Installing packages
 If you need to add a new package, run `npm install package-name --save`.
