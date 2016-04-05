@@ -49,11 +49,12 @@ export default class Hello extends React.Component {
     static propTypes = {
         salutation: React.PropTypes.string,
         name: React.PropTypes.string.isRequired
-    };    
+    }
+
     static defaultProps = {
         salutation: 'Hello',
         name: 'World'
-    };
+    }
     
     constructor(props) {
         super(props)
