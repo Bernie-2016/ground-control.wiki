@@ -66,27 +66,6 @@ export default class Hello extends React.Component {
         return <div>{this.props.salutation} {this.props.name}</div>
     }
 }
-
-
-export class Counter extends React.Component {
-  constructor(props) {
-    super(props);
-    this.state = {count: props.initialCount};
-    this.tick = this.tick.bind(this);
-  }
-  tick() {
-    this.setState({count: this.state.count + 1});
-  }
-  render() {
-    return (
-      <div onClick={this.tick}>
-        Clicks: {this.state.count}
-      </div>
-    );
-  }
-}
-Counter.propTypes = { initialCount: React.PropTypes.number };
-Counter.defaultProps = { initialCount: 0 };
 ```
 
 Each new component should [declare its prop types](https://facebook.github.io/react/docs/reusable-components.html#prop-validation), and if default property values are required, those should be [explicitly defined as well](https://facebook.github.io/react/docs/reusable-components.html#default-prop-values) rather than in the `render` function.
