@@ -42,14 +42,51 @@ Also run `npm shrinkwrap` after every install or version change for a given pack
 ***
 
 ### Writing components
-We use ES2015 classes to declare components. 
+We use ES2015 classes to [declare components](https://facebook.github.io/react/docs/reusable-components.html#es6-classes). 
 
 ```
-class HelloMessage extends React.Component {  
+export default class Hello extends React.Component {
+    static propTypes = {
+        salutation: React.PropTypes.string,
+        name: React.PropTypes.string.isRequired
+    };    
+    static defaultProps = {
+        salutation: 'Hello',
+        name: 'World'
+    };
+    
+    constructor(props) {
+        super(props)
+        this.state = {
+            // .. component state
+        }
+    }
+    
+    render() {
+        return <div>{this.props.salutation} {this.props.name}</div>
+    }
+}
+
+
+export class Counter extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {count: props.initialCount};
+    this.tick = this.tick.bind(this);
+  }
+  tick() {
+    this.setState({count: this.state.count + 1});
+  }
   render() {
-    return <div>Hello {this.props.name}</div>
+    return (
+      <div onClick={this.tick}>
+        Clicks: {this.state.count}
+      </div>
+    );
   }
 }
+Counter.propTypes = { initialCount: React.PropTypes.number };
+Counter.defaultProps = { initialCount: 0 };
 ```
 
 Each new component should [declare its prop types](https://facebook.github.io/react/docs/reusable-components.html#prop-validation), and if default property values are required, those should be [explicitly defined as well](https://facebook.github.io/react/docs/reusable-components.html#default-prop-values) rather than in the `render` function.
