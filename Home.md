@@ -4,6 +4,7 @@
 * [Logging in as an admin user](#logging-in-as-an-admin-user)
 * [Seeding the database](#seeding-the-database)
 * [Installing packages](#installing-packages)
+* [Writing Components](#writing-components)
 * [Creating & running database migrations](#creating--running-database-migrations)
 
 ## [FAQ](#frequently-asked-questions)
@@ -37,6 +38,21 @@ Alternatively run `/.setup-osx` or `./setup-linux` while server is not running.
 If you need to add a new package, run `npm install package-name --save`.
 
 Also run `npm shrinkwrap` after every install or version change for a given package. If you encounter errors you'll need to fix them and re-run `npm shrinkwrap` until successful. This command generates a new `npm-shrinkwrap.json` file which is used to sync package versions between contributors and deploys.
+
+***
+
+### Writing components
+We use ES2015 classes to declare components. 
+
+```
+class HelloMessage extends React.Component {  
+  render() {
+    return <div>Hello {this.props.name}</div>
+  }
+}
+```
+
+Each new component should [declare its prop types](https://facebook.github.io/react/docs/reusable-components.html#prop-validation), and if default property values are required, those should be [explicitly defined as well](https://facebook.github.io/react/docs/reusable-components.html#default-prop-values) rather than in the `render` function.
 
 ***
 
