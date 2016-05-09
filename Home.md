@@ -52,8 +52,7 @@ export default class Hello extends React.Component {
     }
 
     static defaultProps = {
-        salutation: 'Hello',
-        name: 'World'
+        salutation: 'Hello'
     }
     
     constructor(props) {
