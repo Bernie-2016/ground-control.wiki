@@ -21,7 +21,7 @@
 
 By default, two admin level accounts are created by the seed script:
 * username: `admin@localhost.com`, password: `password` (a normal admin user)
-* username: `superuser@localhost.com`, password: `admin` (an admin user with elevated privileges)
+* username: `superuser@localhost.com`, password: `password` (an admin user with elevated privileges)
 
 Log in with either of those credentials when you first go to `localhost:3000` and then check out `localhost:3000/admin`.
 
